@@ -1,15 +1,11 @@
 {
-  "version": "0.752.0",
-  "notes": "# natdal 0.752.0 (beta)\n\nA beta you join with a code, and a new way of numbering natdal.\n\n## What's new\n\n- **The beta is open with a beta access code.** Settings → Updates now shows a **Beta access code**\n  field; once the code is right, the update channel select appears and Beta can be chosen. On the\n  command line, `natdal update channel beta` asks for the code (it is never typed on the command\n  line itself; `--code-stdin` reads it from stdin). Computers that were already on Beta stay on it\n  without a code, and leaving Beta never needs one.\n- **One build for beta and stable.** Every release now reaches the beta channel first, and the very\n  same files go to stable once they have been tried — nothing is built again. A beta build is no\n  longer a different build: every release starts with the agent switches off, on either channel.\n- **New version numbers.** natdal's version is now `0.<build>.0`, the build being the number of\n  changes made to natdal so far — so this release jumps from 0.2.0 to 0.752.0. Bigger numbers are\n  newer; the number says nothing else.\n- **The channel next to the version.** On the beta channel, `natdal --version` and the About window\n  say so after the version, and Settings → Updates marks \"Beta channel\".\n- **Agents** can take a computer off the beta channel (`stop_beta_updates` in `natdal mcp`), never\n  onto it.\n\n## Install\n\n- **Windows 10/11 (x64):** `natdal_0.752.0_x64-setup.exe`. Not code-signed yet: Windows SmartScreen\n  shows a warning — choose **More info → Run anyway**.\n- **macOS 11+ (Apple silicon and Intel):** `natdal_0.752.0_universal.dmg`, signed and notarized.\n- On the beta channel, natdal offers this update by itself (Settings → Updates).",
-  "pub_date": "2026-11-20T01:48:51Z",
+  "version": "0.760.0",
+  "notes": "# natdal 0.760.0 (Windows-only beta)\n\nA beta for **Windows only**, to try the latest changes on Windows sooner. Macs on the beta channel\nsee no update this time and wait for the next beta, which carries both systems.\n\n## What's new\n\n- **Break reminders come again when you keep working.** A reminder no longer resets the work clock:\n  only a real break (being away, or sleep) does. While you keep working, it comes back every 10\n  minutes (5–30, adjustable) with its own words — \"Still no break\", \"70 minutes without a break\" —\n  and every reminder says the minutes you actually worked. **Remind again** has its own switch in\n  Settings (on by default); off, reminders come a full period apart as before.\n- **inkshot: a compact capture toast (Windows).** The toast after a capture is now one short line\n  with natdal's icon, instead of the whole picture covering the place you were about to paste it.\n  A click still opens the file.\n- **One channel word.** `natdal settings list`, `natdal agent-access --json` and the agent settings\n  now say the update channel (stable or beta), as `natdal --version` does; the build's own channel\n  is shown as `build_channel`.\n\n## Install\n\n- **Windows 10/11 (x64):** `natdal_0.760.0_x64-setup.exe`. Not code-signed yet: Windows SmartScreen\n  shows a warning — choose **More info → Run anyway**.\n- On the beta channel, natdal offers this update by itself (Settings → Updates).",
+  "pub_date": "2026-11-30T00:24:23Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2ovLzB4d1dkVWR4dkt0V3V1RlV0bXVySzhZT0lUTGhiRFZGZ3UydEdqZkRISDEydU5MckY1QmpiVkRVS2dLelIrWFpUaXYxcnpvZjhBMkRHUktoSDNZaUI4YlRTWEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MTM5MjMwCWZpbGU6bmF0ZGFsXzAuNzUyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzUyLjAKZ3pGSmZEK1hUZjVXNWtvNVl3b2dBb05CdFZ0Wm9xM0hka29mTndxc1MvV2MzbTNpVmtKalhLcGNUblV0NWROVFZGQ2xxcHdmOXpTT3FGZFdYUVhoQ3c9PQo=",
-      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.752.0/natdal_0.752.0_x64-setup.exe"
-    },
-    "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2ovLzB4d1dkVWNmU2FLUXo0SnIzZnp1dmxCVHQ2ay93OUlodFd6SldBNWFsVFYyMUNyd29JRlpNa0VEY1U4eGRuSFZ0M2dZMGE4V2R4QjJlL1haNzl3RzNJaEhmSmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MTM5MjMxCWZpbGU6bmF0ZGFsXzAuNzUyLjBfYWFyY2g2NC5hcHAudGFyLmd6CXZlcnNpb246MC43NTIuMApyN0cvYTcvU1Y2c2RIckIwaTRrMGc2SjAySWppMlR3VTRBM1dPTHBxVEoyZFhoUzMvblV4c0RPSStGYy9xM1FLYnRBWHRmbWZ0dm16dk1yWitTQW9DZz09Cg==",
-      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.752.0/natdal_0.752.0_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2ovLzB4d1dkVWY5NG9DUEJmT0htQUhXNXZZUWlYSFB4ZVJlODRXcXQ5NnREeVhmbGdzb3ZHdmJnTzgyWndENGtGaDJGazJqcjhsa0lkQjdKclZ5UjQ2ZlZWTUFGaUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk4MjM3CWZpbGU6bmF0ZGFsXzAuNzYwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzYwLjAKWjBveHNZdG1hb25mSFd3MGpST2IwcVVXY0VkZTNra0tydG5BcmtKNWNrbmVDenNNcWdZOXFOdHRDWDlMYUJoc3Fjd09yOFJhckZWWllhVUNXb1BBQUE9PQo=",
+      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.760.0/natdal_0.760.0_x64-setup.exe"
     }
   },
   "access": {
@@ -17,8 +13,8 @@
     "m": 65536,
     "t": 3,
     "p": 1,
-    "salt": "duAgAx/sukut6ew9HLt1xg==",
-    "hash": "ssDq+DLaMJB3Xgo7G6QbckxY3B9DfNzXO31W1hrO/qY=",
+    "salt": "zILXAVqN1H+LsE4sUNwE1Q==",
+    "hash": "GmfQqpSsdDDMS7SCd2nrkplbJnW1VKksq1W09CWluoM=",
     "epoch": 0
   }
 }
