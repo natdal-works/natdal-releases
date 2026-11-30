@@ -1,11 +1,11 @@
 {
-  "version": "0.760.0",
-  "notes": "# natdal 0.760.0 (Windows-only beta)\n\nA beta for **Windows only**, to try the latest changes on Windows sooner. Macs on the beta channel\nsee no update this time and wait for the next beta, which carries both systems.\n\n## What's new\n\n- **Break reminders come again when you keep working.** A reminder no longer resets the work clock:\n  only a real break (being away, or sleep) does. While you keep working, it comes back every 10\n  minutes (5–30, adjustable) with its own words — \"Still no break\", \"70 minutes without a break\" —\n  and every reminder says the minutes you actually worked. **Remind again** has its own switch in\n  Settings (on by default); off, reminders come a full period apart as before.\n- **inkshot: a compact capture toast (Windows).** The toast after a capture is now one short line\n  with natdal's icon, instead of the whole picture covering the place you were about to paste it.\n  A click still opens the file.\n- **One channel word.** `natdal settings list`, `natdal agent-access --json` and the agent settings\n  now say the update channel (stable or beta), as `natdal --version` does; the build's own channel\n  is shown as `build_channel`.\n\n## Install\n\n- **Windows 10/11 (x64):** `natdal_0.760.0_x64-setup.exe`. Not code-signed yet: Windows SmartScreen\n  shows a warning — choose **More info → Run anyway**.\n- On the beta channel, natdal offers this update by itself (Settings → Updates).",
-  "pub_date": "2026-11-30T00:24:23Z",
+  "version": "0.762.0",
+  "notes": "# natdal 0.762.0 (Windows-only beta)\n\nA beta for **Windows only**, to try chess on Windows sooner. Macs on the beta channel see no update\nthis time and wait for the next beta, which carries both systems.\n\n## What's new\n\n- **games: chess.** A new extension, **games**, with a light chess board of its own (no browser\n  window). Play the computer at three levels — choose your colour, take a move back, and close the\n  window whenever you like: the game is kept for next time. Or play another of your own PCs signed\n  in to the same natdal account. Against a person there is no take-back, closing the window\n  resigns, and a dropped connection has a minute to come back before the dropped side loses.\n- **Hide the board at once.** The chess key (Alt+Shift+G) hides the window straight away and brings\n  it back — hiding never resigns.\n- The opponent's last move stays marked, so you can see what changed after you look away.\n- Turn games on or off from the palette; it also has a CLI and MCP tools, like the other extensions.\n\n## Install\n\n- **Windows 10/11 (x64):** `natdal_0.762.0_x64-setup.exe`. Not code-signed yet: Windows SmartScreen\n  shows a warning — choose **More info → Run anyway**.\n- On the beta channel, natdal offers this update by itself (Settings → Updates).",
+  "pub_date": "2026-11-30T01:07:58Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2ovLzB4d1dkVWY5NG9DUEJmT0htQUhXNXZZUWlYSFB4ZVJlODRXcXQ5NnREeVhmbGdzb3ZHdmJnTzgyWndENGtGaDJGazJqcjhsa0lkQjdKclZ5UjQ2ZlZWTUFGaUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk4MjM3CWZpbGU6bmF0ZGFsXzAuNzYwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzYwLjAKWjBveHNZdG1hb25mSFd3MGpST2IwcVVXY0VkZTNra0tydG5BcmtKNWNrbmVDenNNcWdZOXFOdHRDWDlMYUJoc3Fjd09yOFJhckZWWllhVUNXb1BBQUE9PQo=",
-      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.760.0/natdal_0.760.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2ovLzB4d1dkVWJ1WlJrMi94VTBZYmsvVDdsTkpISFlvU1BZdzh6elVyMmNta3RvbkV5eWg4Zy8vWVZ5UFlleWFxbHduM1NqTVRtMVcrV2FzOEcvMEVycjl6YjlvMkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAwODY4CWZpbGU6bmF0ZGFsXzAuNzYyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzYyLjAKUjFOaXJXeHBhOXFaRFhHYUc2K2EwMU5QbDFBczFxLzhmVVVHeVNZc3owU2RzbEJWOHJLS1JBdjdBeEYzN3UxNDVha01nalQza0c0ZUk3dFJhWkNLQ0E9PQo=",
+      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.762.0/natdal_0.762.0_x64-setup.exe"
     }
   },
   "access": {
@@ -13,8 +13,8 @@
     "m": 65536,
     "t": 3,
     "p": 1,
-    "salt": "zILXAVqN1H+LsE4sUNwE1Q==",
-    "hash": "GmfQqpSsdDDMS7SCd2nrkplbJnW1VKksq1W09CWluoM=",
+    "salt": "E0e7BNdKkNZNMTdnLUtPqg==",
+    "hash": "M/QDICfIigmqtqNzm4RGXGSxvF0LEYHhBNTAU/6VJlM=",
     "epoch": 0
   }
 }
