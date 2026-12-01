@@ -1,11 +1,15 @@
 {
-  "version": "0.762.0",
-  "notes": "# natdal 0.762.0 (Windows-only beta)\n\nA beta for **Windows only**, to try chess on Windows sooner. Macs on the beta channel see no update\nthis time and wait for the next beta, which carries both systems.\n\n## What's new\n\n- **games: chess.** A new extension, **games**, with a light chess board of its own (no browser\n  window). Play the computer at three levels — choose your colour, take a move back, and close the\n  window whenever you like: the game is kept for next time. Or play another of your own PCs signed\n  in to the same natdal account. Against a person there is no take-back, closing the window\n  resigns, and a dropped connection has a minute to come back before the dropped side loses.\n- **Hide the board at once.** The chess key (Alt+Shift+G) hides the window straight away and brings\n  it back — hiding never resigns.\n- The opponent's last move stays marked, so you can see what changed after you look away.\n- Turn games on or off from the palette; it also has a CLI and MCP tools, like the other extensions.\n\n## Install\n\n- **Windows 10/11 (x64):** `natdal_0.762.0_x64-setup.exe`. Not code-signed yet: Windows SmartScreen\n  shows a warning — choose **More info → Run anyway**.\n- On the beta channel, natdal offers this update by itself (Settings → Updates).",
-  "pub_date": "2026-11-30T01:07:58Z",
+  "version": "0.766.0",
+  "notes": "# natdal 0.766.0 (beta)\n\nA beta for Windows and macOS with a new extension, **promptmic**.\n\n## What's new\n\n- **promptmic: local voice dictation.** Hold **Alt+Shift+Space** (Option+Shift+Space on a Mac),\n  speak Korean or English, let go, and the text is pasted where you type. Made first for dictating\n  prompts into Claude Code, Cursor and other agents. **Alt+Shift+M** starts and stops listening\n  without holding a key; Esc cancels. A small pill at the bottom of the screen shows \"Listening\"\n  and then \"Transcribing\".\n- **Everything stays on this computer.** Speech is recognised locally by whisper.cpp; the sound is\n  kept in memory only and dropped after transcribing. No account, no cloud and no API cost.\n- **The speech model downloads on first use.** Open Settings → promptmic → Status and choose\n  Download (the default `small` model is about 190 MB; `large-v3-turbo` is the most accurate and\n  needs a fast computer). Each file is checked against a fixed SHA-256 before it is used.\n- **Tidy text.** Fillers (음, 어, um, uh), a word said twice and spacing are cleaned up by fixed\n  rules; a word list turns \"클로드 코드\" into \"Claude Code\". Both can be switched off.\n- **Your clipboard comes back.** The text sits on the clipboard only for the paste; what you had\n  copied (text or a picture) is put back, and the temporary clip is never synced by clipmesh or\n  kept in Windows' clipboard history.\n- **Permissions.** On a Mac, promptmic asks for the **Microphone** the first time it listens, and\n  needs **Accessibility** to paste (without it the text is only copied). Both are granted to a new\n  natdal helper of its own, so dialmix's and clickloop's permissions are unchanged.\n- **Agents** can read promptmic's status, transcribe a sound file, stop listening and manage models\n  and the word list through MCP — but only a person can start the microphone.\n- On Windows recognition runs on the CPU and is slower than on a Mac (Metal); try `base` on an older\n  PC.\n\n## Install\n\n- **Windows 10/11 (x64):** `natdal_0.766.0_x64-setup.exe`. Not code-signed yet: Windows SmartScreen\n  shows a warning — choose **More info → Run anyway**.\n- **macOS 11+ (Apple silicon):** `natdal_0.766.0_aarch64.dmg`, signed and notarized.\n- On the beta channel, natdal offers this update by itself (Settings → Updates).",
+  "pub_date": "2026-12-01T22:49:14Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2ovLzB4d1dkVWJ1WlJrMi94VTBZYmsvVDdsTkpISFlvU1BZdzh6elVyMmNta3RvbkV5eWg4Zy8vWVZ5UFlleWFxbHduM1NqTVRtMVcrV2FzOEcvMEVycjl6YjlvMkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAwODY4CWZpbGU6bmF0ZGFsXzAuNzYyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzYyLjAKUjFOaXJXeHBhOXFaRFhHYUc2K2EwMU5QbDFBczFxLzhmVVVHeVNZc3owU2RzbEJWOHJLS1JBdjdBeEYzN3UxNDVha01nalQza0c0ZUk3dFJhWkNLQ0E9PQo=",
-      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.762.0/natdal_0.762.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2ovLzB4d1dkVVl2K1UvNlRva3JWQld1VEVVUTlFdUozT0QwU2tjNDFVa0RPbXVCTGRCTlFFbHZzY2xNcnhlc3p3SzRQcktBK2NwS2ZaaEN0Ry82NUVacmZYcHNQUXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTY1MzI5CWZpbGU6bmF0ZGFsXzAuNzY2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzY2LjAKTXd2dXBHN0Z0dENZQXRWSHAyK0FWa2tzekZHc0Z6MTN0OXdPL29GaTFydVpzQkd0cTExZ2hkbStMbk1hMUx3Z1lmbk9yYkxWSVNGaGMzVmtJSEwyQmc9PQo=",
+      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.766.0/natdal_0.766.0_x64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2ovLzB4d1dkVWJCc0FWUjFyNXkxSWVXNk1KNis4WG0vR240UW1IcGtweEVkbE9IVEdEcHBNZzduQ0oxZlVVZzJDRlZKVlhIWWIvWHBHTTlGUFkvTWdsd2tSTDF6ZkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTY1MzI5CWZpbGU6bmF0ZGFsXzAuNzY2LjBfYWFyY2g2NC5hcHAudGFyLmd6CXZlcnNpb246MC43NjYuMAp0amhZWmduM0YwWWxOLzFKeUQ2SFkzT2dySGVQdmVwNnNFNVpoYmJaZk5YRVhQL29USnM4bXJxR09CTngyWXZ2bFlYRldWckR4YWVRNysvQ0swVHVBZz09Cg==",
+      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.766.0/natdal_0.766.0_aarch64.app.tar.gz"
     }
   },
   "access": {
@@ -13,8 +17,8 @@
     "m": 65536,
     "t": 3,
     "p": 1,
-    "salt": "E0e7BNdKkNZNMTdnLUtPqg==",
-    "hash": "M/QDICfIigmqtqNzm4RGXGSxvF0LEYHhBNTAU/6VJlM=",
+    "salt": "KirmRsAVqnCouTZ0hNJ3yA==",
+    "hash": "ULPIhz4vFjK+/LfQNtaeFRtofefekAOcHdheulW5h0A=",
     "epoch": 0
   }
 }
