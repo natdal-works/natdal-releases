@@ -1,15 +1,15 @@
 {
-  "version": "0.781.0",
-  "notes": "# natdal 0.781.0 (beta)\n\nA beta for Windows and macOS: captures aimed to the pixel, a new extension for writing to friends,\nand natdal's windows redrawn.\n\n## What's new\n\n- **inkshot: aim to the pixel.** Dashed guides cross the display through the pointer, and a loupe\n  magnifies the pixels round it and names the colour. The arrow keys move the pointer by 1 px\n  (Shift: 10) and **C** copies the colour. While dragging, **Shift** keeps a square and holding\n  **Space** moves the area; after the drag the arrows move the selection and Ctrl+arrows resize it.\n- **inkshot: a new look.** The capture toolbar, the recording bar, the clock and the hints are\n  redrawn, and follow natdal's theme, light or dark.\n- **friends: write to each other, computer to computer.** Switch the new **friends** extension on,\n  press **Alt+Shift+F** (Option+Shift+F on a Mac) and send somebody an invite link; it works once,\n  for 7 days. Messages go end-to-end encrypted between your computers and are kept only there. A\n  message to a computer that is off waits on yours and goes when both are on. Both people need a\n  natdal account and this beta. Agents can read the extension's status only, never a message.\n- **tools: Time used.** A record of when you start and stop each day and which app you use, with a\n  CSV export (Settings → tools → Time used). It is off until you switch it on and stays on this\n  computer; ten minutes or more away are not counted. Window titles are never recorded.\n- **natdal's windows are rebuilt.** Settings, shortcuts, feedback, the file windows and the control\n  panel share one set of controls. The control panel lists only the extensions that exist.\n\n## Removed\n\n- **The break reminder**, replaced by Time used. Its commands (`natdal-tools breaks …`) and its agent\n  tools no longer answer.\n\n## Please try\n\nThis beta passed the automated tests, but captures, friends and the new windows have not yet been\nused by hand on real Windows and macOS screens. Tell us what looks wrong from natdal's feedback\nwindow.\n\n## Install\n\n- **Windows 10/11 (x64):** `natdal_0.781.0_x64-setup.exe`. Not code-signed yet: Windows SmartScreen\n  shows a warning — choose **More info → Run anyway**.\n- **macOS 11+ (Apple silicon):** `natdal_0.781.0_aarch64.dmg`, signed and notarized.\n- On the beta channel, natdal offers this update by itself (Settings → Updates).",
-  "pub_date": "2026-12-24T01:49:05Z",
+  "version": "0.785.0",
+  "notes": "# natdal 0.785.0 (beta)\n\nA small beta for Windows and macOS: updating natdal takes one press.\n\n## What's new\n\n- **Update from the tray.** When a newer version is out, the tray menu says **Update now (v…)**. One\n  press installs it and restarts natdal: no window, no question. The menu says \"Updating to v…\"\n  while it goes, and a message opens only if it fails.\n- **One button on the Updates page.** It is **Check for updates**, or **Update to the latest\n  version** once there is one. What changed is a link to the release's web page. The channel, the beta\n  access code and the automatic check are under **Advanced**.\n- If an even newer version came out after the one you were shown, the newer one is installed.\n\nnatdal still never installs an update by itself: you press the button.\n\n**From 0.781.0 or earlier, this update still goes the old way**: Settings → Updates → Install and\nrestart. The one-press update is there from the next version on.\n\nEverything else is as in 0.781.0: inkshot's guides and loupe, friends, Time used and the rebuilt\nwindows.\n\n## Install\n\n- **Windows 10/11 (x64):** `natdal_0.785.0_x64-setup.exe`. Not code-signed yet: Windows SmartScreen\n  shows a warning — choose **More info → Run anyway**.\n- **macOS 11+ (Apple silicon):** `natdal_0.785.0_aarch64.dmg`, signed and notarized.",
+  "pub_date": "2026-12-24T03:07:53Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2ovLzB4d1dkVWFaNUNVVXVqbTl5SWpML25TRVhKalZqNFBwaGNXNm16ZlpVODJuY05WT1hyRHZGUERlN3VZR3diU2hOM0llcDBIM052TGQxdEZKVDRkYVRjTGF4cEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc2OTAxCWZpbGU6bmF0ZGFsXzAuNzgxLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzgxLjAKbEU5dWdyeTNzTG1lZEZidnVkbXBCaDRrNThmREtaVDBqeDZLZXkzU2p4SExXOW85QktoNmkzWXNCR3JoZEplR3BtRitWUmhLL3gxSzUwR1JuOTIrQWc9PQo=",
-      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.781.0/natdal_0.781.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2ovLzB4d1dkVVlBcXVRcjJhakl3VmtxN29KdWk1Z1F4VjdkdTVjcU5BN1R1QmMxbHQrT2poQjU4R3dQTGprLzlJTGFVdElmdjVBcDB6c3lVZWkxTWpTcFVwS2RoUFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDgxNjQxCWZpbGU6bmF0ZGFsXzAuNzg1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzg1LjAKb1NBMjdpRkhPb2NIZjc0bG5ETU8yVFEycDVWZHh1aHJIcGFkN2JwR0lidDlzU3FBWlBMbnlQYkFabzlnK1VDdFRMSDVpL25qL09tdkpINkQxQXNNQ3c9PQo=",
+      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.785.0/natdal_0.785.0_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2ovLzB4d1dkVVE3UmNSVk5JTjBhZHY2QmxwcWw5RmFCY0F1WFZKVTY1TVVoeXZhUDE2d2wyVnVHYVBaVlZDK3hEOEREYnpzMGU0bmwvU2pyK1RtVzhPbkNDekJ4ZkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc2OTAyCWZpbGU6bmF0ZGFsXzAuNzgxLjBfYWFyY2g2NC5hcHAudGFyLmd6CXZlcnNpb246MC43ODEuMApNMWdqMVBkVXJUV28zVFg4TWFIQkxvNHNsN1JvL1V2TERadmV4MEd2anY2Q1JoSWc4YlpCMEozSWRZeE5vR2VibXNHeCtzcWVxL3prcWVoek95TUNEUT09Cg==",
-      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.781.0/natdal_0.781.0_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2ovLzB4d1dkVVdONmpoYTk5SStlUlRiZGZkRVU0dHNHd3EvT2Z3emxSVlptTmJ3VjdvbDcvcW41TS9sWXdITGt1YmIzeWtFNUVzSUcwKzdDb2V0c1RxVW1oa3dNY3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDgxNjQyCWZpbGU6bmF0ZGFsXzAuNzg1LjBfYWFyY2g2NC5hcHAudGFyLmd6CXZlcnNpb246MC43ODUuMAo5UGZqZk9wQXo2bUpqTGl0WHhhSkt2SVFVWldPUW1Ic0NHSFlHSnZtR0ROcHd3S2IxL3lpc0Fkd0djdExoajZWNDJCMWg0M2RWVHJEUUNJUkUvMnVDdz09Cg==",
+      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.785.0/natdal_0.785.0_aarch64.app.tar.gz"
     }
   },
   "access": {
@@ -17,8 +17,8 @@
     "m": 65536,
     "t": 3,
     "p": 1,
-    "salt": "TG0STTrnWE/zXOISoLBVYQ==",
-    "hash": "GtXsC814FafPnDf4M69SPmxx6p68Mi47rtOXULea+Uc=",
+    "salt": "pTCSyLI06Xba81VSY1Wn7w==",
+    "hash": "q+Po4k11BSDAf4slT/fkeU844yZSjzwMXTcGxbv9rm8=",
     "epoch": 0
   }
 }
