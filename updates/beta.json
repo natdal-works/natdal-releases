@@ -1,15 +1,15 @@
 {
-  "version": "0.785.0",
-  "notes": "# natdal 0.785.0 (beta)\n\nA small beta for Windows and macOS: updating natdal takes one press.\n\n## What's new\n\n- **Update from the tray.** When a newer version is out, the tray menu says **Update now (v…)**. One\n  press installs it and restarts natdal: no window, no question. The menu says \"Updating to v…\"\n  while it goes, and a message opens only if it fails.\n- **One button on the Updates page.** It is **Check for updates**, or **Update to the latest\n  version** once there is one. What changed is a link to the release's web page. The channel, the beta\n  access code and the automatic check are under **Advanced**.\n- If an even newer version came out after the one you were shown, the newer one is installed.\n\nnatdal still never installs an update by itself: you press the button.\n\n**From 0.781.0 or earlier, this update still goes the old way**: Settings → Updates → Install and\nrestart. The one-press update is there from the next version on.\n\nEverything else is as in 0.781.0: inkshot's guides and loupe, friends, Time used and the rebuilt\nwindows.\n\n## Install\n\n- **Windows 10/11 (x64):** `natdal_0.785.0_x64-setup.exe`. Not code-signed yet: Windows SmartScreen\n  shows a warning — choose **More info → Run anyway**.\n- **macOS 11+ (Apple silicon):** `natdal_0.785.0_aarch64.dmg`, signed and notarized.",
-  "pub_date": "2026-12-24T03:07:53Z",
+  "version": "0.790.0",
+  "notes": "# natdal 0.790.0 (beta)\n\nnatdal becomes one work tool for your own computers: no account, a first screen with your devices,\nand settings that show only what you need to choose.\n\n## Before you update\n\n**Update every computer.** Computers on this version and computers on an older one do not share the\nclipboard with each other. Clipboard and file sharing now need\n[Tailscale](https://tailscale.com/download) on each computer, signed in to the same account.\nIf your security software asks whether `natdal-net.exe` may use the network, allow it: that is the\nprogram that shares between your computers.\n\n## What's new\n\n- **No login.** natdal has no account any more. Your computers find each other through your own\n  Tailscale network, and what you copy goes straight between them, with no natdal server on the way.\n  Computers of other people on a shared network are left out. When Tailscale is missing or off, the\n  first screen says so and has the button that fixes it.\n- **One app.** The list of extensions is gone. The first screen shows your devices (press one to send\n  it files), a pause, and the capture tools with their keys. Each feature is named by what it does and\n  is switched on or off in its own settings. What you had switched off stays off.\n- **Shorter settings.** Each page shows what you have to choose; the rest is under **Advanced**. Your\n  settings are kept.\n- **Choose where captures go.** Either always to the devices you picked, or natdal asks each time with\n  a small card. Copied text always goes to all your devices.\n- **Email support** in the tray menu replaces the feedback window.\n\nChess, friends and messages are hidden in this version. Nothing you had in them is deleted.\n\n## Install\n\n- **Windows 10/11 (x64):** `natdal_0.790.0_x64-setup.exe`. Not code-signed yet: Windows SmartScreen\n  shows a warning — choose **More info → Run anyway**.\n- **macOS 11+ (Apple silicon):** `natdal_0.790.0_aarch64.dmg`, signed and notarized.",
+  "pub_date": "2026-12-26T08:30:40Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2ovLzB4d1dkVVlBcXVRcjJhakl3VmtxN29KdWk1Z1F4VjdkdTVjcU5BN1R1QmMxbHQrT2poQjU4R3dQTGprLzlJTGFVdElmdjVBcDB6c3lVZWkxTWpTcFVwS2RoUFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDgxNjQxCWZpbGU6bmF0ZGFsXzAuNzg1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzg1LjAKb1NBMjdpRkhPb2NIZjc0bG5ETU8yVFEycDVWZHh1aHJIcGFkN2JwR0lidDlzU3FBWlBMbnlQYkFabzlnK1VDdFRMSDVpL25qL09tdkpINkQxQXNNQ3c9PQo=",
-      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.785.0/natdal_0.785.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2ovLzB4d1dkVWJHdXlDUTNoME9hajB0YndhejEvdDExNFg5TWZjZVJXeDZ6L3d6endqaHRoTU93S1ZEVEEwempmRXVuNWNrQkJpb0lyQkQwOFduV3RXak9BZlhkWlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjcwNjc1CWZpbGU6bmF0ZGFsXzAuNzkwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzkwLjAKSzQ3dERxRE9vVWhtSHZZRTIxVGlQUWdlWFhZeTYzNXFkR1hsYjNLQ3ZwMThXc2g2YkIrdG55aTd0L2t2aWJnMEVQSENpRnp4TVlWV0RHOWtrUVJoREE9PQo=",
+      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.790.0/natdal_0.790.0_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2ovLzB4d1dkVVdONmpoYTk5SStlUlRiZGZkRVU0dHNHd3EvT2Z3emxSVlptTmJ3VjdvbDcvcW41TS9sWXdITGt1YmIzeWtFNUVzSUcwKzdDb2V0c1RxVW1oa3dNY3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDgxNjQyCWZpbGU6bmF0ZGFsXzAuNzg1LjBfYWFyY2g2NC5hcHAudGFyLmd6CXZlcnNpb246MC43ODUuMAo5UGZqZk9wQXo2bUpqTGl0WHhhSkt2SVFVWldPUW1Ic0NHSFlHSnZtR0ROcHd3S2IxL3lpc0Fkd0djdExoajZWNDJCMWg0M2RWVHJEUUNJUkUvMnVDdz09Cg==",
-      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.785.0/natdal_0.785.0_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2ovLzB4d1dkVVhhelZLeHd3UE5YQ0RCK05LalorSXBDMkpRM0s4cmwxekcvbXV6TGxzS3doeDFqbDF6bG9OYk9ZV1BTb3ZLb21sdE94QVJEdDl4NnF3ZGFaNURscncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjcwNjc2CWZpbGU6bmF0ZGFsXzAuNzkwLjBfYWFyY2g2NC5hcHAudGFyLmd6CXZlcnNpb246MC43OTAuMAp5Yzd5d3RRSy9VcnpISk4xblJ3WmRodEhZUU1sK1c0U1dkOUQ0bXQyUFA3U1ZRRW1IaU16OXNRajBYL0pnOXhDRkdVbEZvMXV5M2phVVM4ZWVhaStCQT09Cg==",
+      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.790.0/natdal_0.790.0_aarch64.app.tar.gz"
     }
   },
   "access": {
@@ -17,8 +17,8 @@
     "m": 65536,
     "t": 3,
     "p": 1,
-    "salt": "pTCSyLI06Xba81VSY1Wn7w==",
-    "hash": "q+Po4k11BSDAf4slT/fkeU844yZSjzwMXTcGxbv9rm8=",
+    "salt": "MhP9RMo1wl7bdYWDbH0ZNg==",
+    "hash": "iETaV1oHr7vqTPbrUf2Br4kvBCvH2NyFtBeHNOtcY3E=",
     "epoch": 0
   }
 }
