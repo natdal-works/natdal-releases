@@ -1,15 +1,15 @@
 {
-  "version": "0.790.0",
-  "notes": "# natdal 0.790.0 (beta)\n\nnatdal becomes one work tool for your own computers: no account, a first screen with your devices,\nand settings that show only what you need to choose.\n\n## Before you update\n\n**Update every computer.** Computers on this version and computers on an older one do not share the\nclipboard with each other. Clipboard and file sharing now need\n[Tailscale](https://tailscale.com/download) on each computer, signed in to the same account.\nIf your security software asks whether `natdal-net.exe` may use the network, allow it: that is the\nprogram that shares between your computers.\n\n## What's new\n\n- **No login.** natdal has no account any more. Your computers find each other through your own\n  Tailscale network, and what you copy goes straight between them, with no natdal server on the way.\n  Computers of other people on a shared network are left out. When Tailscale is missing or off, the\n  first screen says so and has the button that fixes it.\n- **One app.** The list of extensions is gone. The first screen shows your devices (press one to send\n  it files), a pause, and the capture tools with their keys. Each feature is named by what it does and\n  is switched on or off in its own settings. What you had switched off stays off.\n- **Shorter settings.** Each page shows what you have to choose; the rest is under **Advanced**. Your\n  settings are kept.\n- **Choose where captures go.** Either always to the devices you picked, or natdal asks each time with\n  a small card. Copied text always goes to all your devices.\n- **Email support** in the tray menu replaces the feedback window.\n\nChess, friends and messages are hidden in this version. Nothing you had in them is deleted.\n\n## Install\n\n- **Windows 10/11 (x64):** `natdal_0.790.0_x64-setup.exe`. Not code-signed yet: Windows SmartScreen\n  shows a warning — choose **More info → Run anyway**.\n- **macOS 11+ (Apple silicon):** `natdal_0.790.0_aarch64.dmg`, signed and notarized.",
-  "pub_date": "2026-12-26T08:30:40Z",
+  "version": "0.794.0",
+  "notes": "# natdal 0.794.0 (beta)\n\nA fix for 0.790.0: the keyboard stays with the app you are working in.\n\n## Before you update\n\nComputers on 0.790.0 and 0.794.0 share with each other. A computer on an older version does not: update it.\n\n## Fixed\n\n- **After a capture or the search box (Alt+N, Option+N)**, the window you were in has the keyboard again.\n  On a Mac, what you typed next went nowhere until you clicked; on Windows it could go to a window that\n  is always on top.\n- **When natdal starts on a Mac**, it no longer takes the keyboard from the app you are using.\n\nNew in 0.790.0, if you skipped it: [its notes](https://github.com/natdal-works/natdal-releases/releases/tag/v0.790.0).\n\n## Install\n\n- **Windows 10/11 (x64):** `natdal_0.794.0_x64-setup.exe`. Not code-signed yet: Windows SmartScreen\n  shows a warning — choose **More info → Run anyway**.\n- **macOS 11+ (Apple silicon):** `natdal_0.794.0_aarch64.dmg`, signed and notarized.",
+  "pub_date": "2026-12-26T11:57:58Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2ovLzB4d1dkVWJHdXlDUTNoME9hajB0YndhejEvdDExNFg5TWZjZVJXeDZ6L3d6endqaHRoTU93S1ZEVEEwempmRXVuNWNrQkJpb0lyQkQwOFduV3RXak9BZlhkWlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjcwNjc1CWZpbGU6bmF0ZGFsXzAuNzkwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzkwLjAKSzQ3dERxRE9vVWhtSHZZRTIxVGlQUWdlWFhZeTYzNXFkR1hsYjNLQ3ZwMThXc2g2YkIrdG55aTd0L2t2aWJnMEVQSENpRnp4TVlWV0RHOWtrUVJoREE9PQo=",
-      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.790.0/natdal_0.790.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2ovLzB4d1dkVWV1bGFSMjNhVWN3YzFxWmUrSE5zSTgzeHpMVDYrcGs2TCtEQnVrR3QxZWUxT0JVaUhNRGs3SlJjOWJybGkwZDB5MFJhY2dZRXhLUVJ5SERwNlhmWlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjg2MjQ0CWZpbGU6bmF0ZGFsXzAuNzk0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzk0LjAKdWpBeEJ4bkcxeHlUZjA1TUszQTJNK1REdVkvc2NyZGVYMUcyTHE1OGlUcm9tMWI1MHZjVWxEOVhXMlgvYkhPc0lSSCtuTWhqZXFkSktZODBYVHFyQXc9PQo=",
+      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.794.0/natdal_0.794.0_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2ovLzB4d1dkVVhhelZLeHd3UE5YQ0RCK05LalorSXBDMkpRM0s4cmwxekcvbXV6TGxzS3doeDFqbDF6bG9OYk9ZV1BTb3ZLb21sdE94QVJEdDl4NnF3ZGFaNURscncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjcwNjc2CWZpbGU6bmF0ZGFsXzAuNzkwLjBfYWFyY2g2NC5hcHAudGFyLmd6CXZlcnNpb246MC43OTAuMAp5Yzd5d3RRSy9VcnpISk4xblJ3WmRodEhZUU1sK1c0U1dkOUQ0bXQyUFA3U1ZRRW1IaU16OXNRajBYL0pnOXhDRkdVbEZvMXV5M2phVVM4ZWVhaStCQT09Cg==",
-      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.790.0/natdal_0.790.0_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2ovLzB4d1dkVWNxRlBPRFFPT3RmWDZMcVNrVHpWbU5EdThpZk5KZWVhaEtSQ2UweFo0S3NIMFE5OE1FTE81b1NhQWxvc0EzTUFUN3R5S2NHbjhVWWdZREhDaG1Ga0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjg2MjQ0CWZpbGU6bmF0ZGFsXzAuNzk0LjBfYWFyY2g2NC5hcHAudGFyLmd6CXZlcnNpb246MC43OTQuMAo3OXdLekk2M3VzeDdFbXdXY3h2RFovazJBL3dueGcvT0V4S3RaNzE3ZjVzMmJxUlpWanl6aWZjMENSS3daRmEzWm5rc1oyazZyS0t4ZndlRVJFMjJDZz09Cg==",
+      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.794.0/natdal_0.794.0_aarch64.app.tar.gz"
     }
   },
   "access": {
@@ -17,8 +17,8 @@
     "m": 65536,
     "t": 3,
     "p": 1,
-    "salt": "MhP9RMo1wl7bdYWDbH0ZNg==",
-    "hash": "iETaV1oHr7vqTPbrUf2Br4kvBCvH2NyFtBeHNOtcY3E=",
+    "salt": "ep/tQ7SZ8GSeicmg6wiycw==",
+    "hash": "WehQ6+egIxVM+19kVsickbtZsvJ/dSl6I69ZGXRZ8lY=",
     "epoch": 0
   }
 }
