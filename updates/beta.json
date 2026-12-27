@@ -1,15 +1,15 @@
 {
-  "version": "0.794.0",
-  "notes": "# natdal 0.794.0 (beta)\n\nA fix for 0.790.0: the keyboard stays with the app you are working in.\n\n## Before you update\n\nComputers on 0.790.0 and 0.794.0 share with each other. A computer on an older version does not: update it.\n\n## Fixed\n\n- **After a capture or the search box (Alt+N, Option+N)**, the window you were in has the keyboard again.\n  On a Mac, what you typed next went nowhere until you clicked; on Windows it could go to a window that\n  is always on top.\n- **When natdal starts on a Mac**, it no longer takes the keyboard from the app you are using.\n\nNew in 0.790.0, if you skipped it: [its notes](https://github.com/natdal-works/natdal-releases/releases/tag/v0.790.0).\n\n## Install\n\n- **Windows 10/11 (x64):** `natdal_0.794.0_x64-setup.exe`. Not code-signed yet: Windows SmartScreen\n  shows a warning — choose **More info → Run anyway**.\n- **macOS 11+ (Apple silicon):** `natdal_0.794.0_aarch64.dmg`, signed and notarized.",
-  "pub_date": "2026-12-26T11:57:58Z",
+  "version": "0.806.0",
+  "notes": "# natdal 0.806.0 (beta)\n\nRecord a meeting's sound with one key, send recordings to another computer, and receive from your phone.\n\n## Before you update\n\nComputers on 0.790.0 and later share with each other. A computer on an older version does not: update it.\nIf your security software asks whether `natdal-net.exe` may use the network, allow it: that is the\nprogram that shares between your devices.\n\nThis version changes the key natdal checks its updates with. Take it first: a version before it cannot\nupdate straight to a later one.\n\n## New\n\n- **Record the sound alone.** Alt+Shift+M (Option+Shift+M), or **Record sound** on the first screen, records\n  your microphone and the computer's sound, without the screen. The same key stops and saves an M4A file.\n  macOS 15 or later on a Mac.\n- **Send a recording on.** When a recording ends, a small card sends the file to another of your computers.\n- **Files between your own computers arrive at once.** Nobody has to press Accept on the other one. What\n  an AI agent sends is still asked first.\n- **Ready for natdal on your phone.** This computer can take text, pictures and files from the phone app,\n  which is still being made. **Receive from my phone** in the clipboard settings turns it off.\n\n## Removed\n\n- **Dictation.** Your recordings and settings of other features are not touched; the speech models it\n  downloaded are deleted.\n\n## Fixed\n\n- The settings and shortcuts windows come to the front when the search box opens them.\n- F and R work again in a capture after one that ended with Ctrl+C or Ctrl+S.\n- Picking a window for a capture no longer stops at an invisible window lying over it.\n- A menu of the app in front no longer opens after the search box closes.\n- The eraser in presentation mode takes a line also when moved fast.\n- \"Record keys\" listens at once, and the folder for captures can go back to the usual one.\n- On a Mac, keys in the settings are named as on its keyboard.\n- **Pause sharing** closes the links to your other devices. Before, they still showed this computer as\n  connected.\n- Status lines are in Korean when natdal is.\n- Windows: uninstalling after an update leaves no old program files behind.\n\n## Install\n\n- **Windows 10/11 (x64):** `natdal_0.806.0_x64-setup.exe`. Not code-signed yet: Windows SmartScreen\n  shows a warning — choose **More info → Run anyway**.\n- **macOS 11+ (Apple silicon):** `natdal_0.806.0_aarch64.dmg`, signed and notarized.",
+  "pub_date": "2026-12-27T11:57:12Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2ovLzB4d1dkVWV1bGFSMjNhVWN3YzFxWmUrSE5zSTgzeHpMVDYrcGs2TCtEQnVrR3QxZWUxT0JVaUhNRGs3SlJjOWJybGkwZDB5MFJhY2dZRXhLUVJ5SERwNlhmWlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjg2MjQ0CWZpbGU6bmF0ZGFsXzAuNzk0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNzk0LjAKdWpBeEJ4bkcxeHlUZjA1TUszQTJNK1REdVkvc2NyZGVYMUcyTHE1OGlUcm9tMWI1MHZjVWxEOVhXMlgvYkhPc0lSSCtuTWhqZXFkSktZODBYVHFyQXc9PQo=",
-      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.794.0/natdal_0.794.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2ovLzB4d1dkVWNmYjM2VXRZNkhrSnFsV1pNTm83OEZ4SVozbitCVk9tRVlsUjF4Z0lueTlJNE8xUE0yU1lPUUdvUlhycFNiMlJzQ3JxU2JxYmh4dDdXQmZjQ2Y0andnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzY5NzYzCWZpbGU6bmF0ZGFsXzAuODA2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuODA2LjAKZHlOT0NVblNqaFphbFppNVJkWGIwdzBMY0dueHRicXJJeTJGdHluM0wyYWg2NDFVWDdWUHg3elRqS3d5S1NnK0VhUU1nMllEYm1zYUNMUE91TVRwQXc9PQo=",
+      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.806.0/natdal_0.806.0_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2ovLzB4d1dkVWNxRlBPRFFPT3RmWDZMcVNrVHpWbU5EdThpZk5KZWVhaEtSQ2UweFo0S3NIMFE5OE1FTE81b1NhQWxvc0EzTUFUN3R5S2NHbjhVWWdZREhDaG1Ga0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjg2MjQ0CWZpbGU6bmF0ZGFsXzAuNzk0LjBfYWFyY2g2NC5hcHAudGFyLmd6CXZlcnNpb246MC43OTQuMAo3OXdLekk2M3VzeDdFbXdXY3h2RFovazJBL3dueGcvT0V4S3RaNzE3ZjVzMmJxUlpWanl6aWZjMENSS3daRmEzWm5rc1oyazZyS0t4ZndlRVJFMjJDZz09Cg==",
-      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.794.0/natdal_0.794.0_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZ2ovLzB4d1dkVWFqUGwrM1ZCbnkvK2hrVHFncS9tdVZtTFlJOFhvS3c5TTdSa2pIaXg5TjV3akorY2d4SVpXVmFVTW5qZmJTeDYwYnNiWjBqZ1plS1BKWVRKeUpJOGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzY5NzYzCWZpbGU6bmF0ZGFsXzAuODA2LjBfYWFyY2g2NC5hcHAudGFyLmd6CXZlcnNpb246MC44MDYuMAoyMlY1WHk0aytpd1pSWHgzUmJ0L0tsb04zT0pFbm41SE5VaTBJRTJLTlhsOXU1OGhoWlJCUFVvNnpFMXk4a0FBUTFBbGwyaVJ0SWJzSzB3VUNpU25CQT09Cg==",
+      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.806.0/natdal_0.806.0_aarch64.app.tar.gz"
     }
   },
   "access": {
@@ -17,8 +17,8 @@
     "m": 65536,
     "t": 3,
     "p": 1,
-    "salt": "ep/tQ7SZ8GSeicmg6wiycw==",
-    "hash": "WehQ6+egIxVM+19kVsickbtZsvJ/dSl6I69ZGXRZ8lY=",
+    "salt": "hvTkXu9Jw2oRNnHo7rYHMw==",
+    "hash": "hFRL4kL2E4f+ajPWhEQm86pMy5NA5D4elH29e86yxPY=",
     "epoch": 0
   }
 }
