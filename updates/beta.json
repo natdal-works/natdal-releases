@@ -1,15 +1,15 @@
 {
-  "version": "0.812.0",
-  "notes": "# natdal 0.812.0 (beta)\n\nSend feedback by mail, and copied text that no longer gets lost between two computers.\n\n## Before you update\n\nFrom 0.806.0 the update installs from inside natdal. **An older version cannot update to this one**: it\nstops with a signature error and stays as it is. Download the installer below and run it; your settings\nare kept.\n\nIf your security software asks whether `natdal-net.exe` may use the network, allow it: that is the\nprogram that shares between your devices.\n\n## New\n\n- **Send feedback by mail.** The tray menu's **Send feedback…** opens a small window: write in your mail\n  app or Gmail, or copy the address.\n\n## Fixed\n\n- Text copied right after something arrived from another computer reaches the others also when the\n  computers' clocks differ. Update every computer: each one fixes what it sends.\n\n## Install\n\n- **Windows 10/11 (x64):** `natdal_0.812.0_x64-setup.exe`. Not code-signed yet: Windows SmartScreen\n  shows a warning — choose **More info → Run anyway**.\n- **macOS 11+ (Apple silicon):** `natdal_0.812.0_aarch64.dmg`, signed and notarized.",
-  "pub_date": "2026-12-27T13:21:22Z",
+  "version": "0.816.0",
+  "notes": "# natdal 0.816.0 (beta)\n\nnatdal is one program now, a third of the size to download, and an agent needs one MCP server for all of it.\n\n## Before you update\n\nFrom 0.806.0 or 0.812.0 the update installs from inside natdal, and your settings are kept.\n**An older version cannot update to this one**: it stops with a signature error and stays as it is.\nDownload the installer below and run it; your settings are kept.\n\nOn Windows, your security software may ask whether `natdal.exe` may use the network. Allow it: it is what\nshares between your devices, and it was `natdal-net.exe` before.\n\n## New\n\n- **One MCP server for your agent.** `natdal mcp` offers everything natdal can do: the clipboard, captures and\n  recordings, sound and brightness, the handy tools and auto click. An agent that is set up with an old\n  one, such as `clipmesh mcp`, keeps working.\n- **One command.** `natdal volume 30` or `natdal screenshot` in a terminal; `natdal help` lists the rest.\n\n## Changed\n\n- The features are called what they do: clipboard, capture, sound, tools and auto click. The old names,\n  clipmesh among them, are gone from the windows and commands. Commands you already use still answer.\n- The Windows installer is 15 MB instead of 52 MB, the Mac one 34 MB instead of 89 MB.\n- If a script of yours reads `natdal settings list --json`: `app` is now `feature`, and a shortcut's id starts\n  with the feature's name (`capture.capture`, before `inkshot.capture`).\n\n## Fixed\n\n- On a Mac, quitting natdal with ⌘Q stops everything it runs.\n- On Windows, the files an update sets aside are deleted at the next start.\n\n## Also new if you come from 0.806.0\n\n- **Send feedback…** in the tray menu writes a mail: in your mail app or Gmail, or copy the address.\n- Text copied right after something arrived from another computer is no longer lost when the computers'\n  clocks differ.\n\n## Install\n\n- **Windows 10/11 (x64):** `natdal_0.816.0_x64-setup.exe`. Not code-signed yet: Windows SmartScreen\n  shows a warning — choose **More info → Run anyway**.\n- **macOS 11+ (Apple silicon):** `natdal_0.816.0_aarch64.dmg`, signed and notarized.",
+  "pub_date": "2026-12-27T16:01:04Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRenpja3ZzQk9OTlNyNGI5THhvakhkaC8zSVJJd0JieXlSYmNsSzY5OW5qbkVkSjdJZ1VRZXduNTF6a0RpODZwOWYvZlhZMVJzQi9ZTDdTeURkMVV2a0Y2cU1NVUE0bndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzc2Njk0CWZpbGU6bmF0ZGFsXzAuODEyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuODEyLjAKVTVWM05XNzFGV2M1cXplQkNURFpnMkRYNlptTU84VHJGZzhzWUpGNFpiTjl4QXJWTGR2cEE2elNtY3FLa2dhazNXSWpmQlQ5Y3NWbDI3S3dlTGVvQlE9PQo=",
-      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.812.0/natdal_0.812.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRenpja3ZzQk9OTlc0bW13VFJySlh6MXl6M2hnVmxpZmFWTEhaanZkeUhjT2hDc2ZFcTg1S0RML3JFcno3ZkhjL1hUbEJ2c2VnTDdiSjA2aWlNdmpXRkpiUkhQU3FteFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzg2ODkzCWZpbGU6bmF0ZGFsXzAuODE2LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuODE2LjAKL1NRWFQrMkxUODRVS09lcWtydFBQVkxDMlJxcGZoUjVsWm1DTi9wTnZ1UVhjT3ZFdS9rcWpObDRPcUN0dGtjUXUvdmxiYzVBZytMTXplMTB5a3g4RGc9PQo=",
+      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.816.0/natdal_0.816.0_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRenpja3ZzQk9OTlN1N0orcGxiQUwweFgwYmJ1L3phcEFrMUEzZy83NjFZbFlDblVuWlJEalZPZm4zNzB6ZE1hUVZzOUZwMENGOVl5eHp4aVhsWXgyZDJFcXRZRzI4bXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzc2Njk0CWZpbGU6bmF0ZGFsXzAuODEyLjBfYWFyY2g2NC5hcHAudGFyLmd6CXZlcnNpb246MC44MTIuMAo3YnppVGR4VU5HZHFHeHYzcmhmQkFpV3RVZUZLTGEwQS9ERUJrSjYrUTMwWnA1RHhvRVo3MEsvR2svUTNvdEprNFFLbGs1RmFYejYrRTBNSm83NmdDQT09Cg==",
-      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.812.0/natdal_0.812.0_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRenpja3ZzQk9OTlY5UlAwV0ZVV1hUNnRQVzhxcXVGUWIzNjh2Z2RBY1Foc2JmNnVkSWVrQStaSmdpMnhSV1NrREZwdXlLZmlpcitDekhmWVAzeGNaR2o5QlFnU0twelFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzg2ODkzCWZpbGU6bmF0ZGFsXzAuODE2LjBfYWFyY2g2NC5hcHAudGFyLmd6CXZlcnNpb246MC44MTYuMAo4R210cmljZHdMVmd2TlJhTFdYd25FYnRNMERNTTd4VnFrUDVXRWwzMDhuK2N0OWtld0hvUklmMCtiVmc3cXFYM2dMVGlWTnNQd3BBUHJMOHVEbmNEZz09Cg==",
+      "url": "https://github.com/natdal-works/natdal-releases/releases/download/v0.816.0/natdal_0.816.0_aarch64.app.tar.gz"
     }
   },
   "access": {
@@ -17,8 +17,8 @@
     "m": 65536,
     "t": 3,
     "p": 1,
-    "salt": "v1HLTFwiNEyc0n3UQUI40w==",
-    "hash": "j4CYkyRy50fON2Lg9jjC+hhpYvFyvMfuf8AQHSlj6Ds=",
+    "salt": "CwyPIPsHHHuLBNOzILHfFA==",
+    "hash": "lSktnb51YvwW+6fefRtBO4lh9wVcgTy7q/mXtpRdBeE=",
     "epoch": 0
   }
 }
